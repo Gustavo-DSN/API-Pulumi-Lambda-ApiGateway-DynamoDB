@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+
+venv/
+.env
+
+Pulumi.*.yaml
+*.backup
+*.bag
+
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
